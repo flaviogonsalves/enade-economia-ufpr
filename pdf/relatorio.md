@@ -309,12 +309,10 @@ As recomendações abaixo são propostas para discussão no Departamento. Não s
 
 - [ ] Incorporar IDD e CPC de 2025 quando o Inep os divulgar.
 - [ ] Avaliar uma solicitação ao Sedap para vincular nota e perfil no nível do estudante e estimar modelos individuais e regressões quantílicas com controles.
-- [ ] Publicar a base e os scripts em um repositório, após confirmar o destino.
-- [ ] Pedir a professores de econometria, estatística e teoria que revisem a classificação das questões de 2015 a 2022 (`classificacao_itens_historico.csv`).
 
 ## Anexo: reprodutibilidade
 
-O pipeline completo está na pasta `Documents/enade_economia/analise`. Os scripts são em Python e devem ser executados em ordem a partir dessa pasta. As instruções estão no README.
+O pipeline completo está no repositório [github.com/flaviogonsalves/enade-economia-ufpr](https://github.com/flaviogonsalves/enade-economia-ufpr), com os scripts, as tabelas de resultados, os enunciados de 2025 e este relatório. Os scripts são em Python e devem ser executados em ordem a partir da raiz do repositório. Os microdados não estão incluídos; o README indica onde baixá-los no portal do Inep.
 
 | Script | O que faz | Principais saídas |
 | --- | --- | --- |
