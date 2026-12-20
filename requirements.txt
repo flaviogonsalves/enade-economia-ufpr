@@ -1,0 +1,7 @@
+pandas
+numpy
+openpyxl
+statsmodels
+matplotlib
+pdfplumber
+markdown

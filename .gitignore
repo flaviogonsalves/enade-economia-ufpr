@@ -1,0 +1,11 @@
+dados/
+provas25/
+__pycache__/
+*.pyc
+.DS_Store
+pdf/relatorio.html
+pdf/relatorio.pdf
+pdf/paginas.json
+pdf/secoes.json
+pdf/img/
+_stage/
